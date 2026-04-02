@@ -1,0 +1,138 @@
+body {
+  font-family: 'Crimson Pro', serif;
+  font-size: 17px;
+  margin: 0;
+  background: #f8f6f3;
+  color: #2e2b28;
+}
+
+h1 {
+  font-family: 'Crimson Pro', serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 16px 0 8px 0;
+}
+
+h2 {
+  font-family: 'Crimson Pro', serif;
+  font-size: 21px;
+  font-weight: 600;
+  color: #d4763a;
+  margin: 0 0 6px 0;
+}
+
+a {
+  color: #d4763a;
+  text-decoration: none;
+}
+
+p {
+  line-height: 1.55;
+  color: #504b45;
+  margin: 0;
+}
+
+.page {
+  display: flex;
+  gap: 50px;
+  max-width: 820px;
+  margin: 44px auto;
+  padding: 0 28px;
+  align-items: flex-start;
+}
+
+.col-left {
+  flex: 0 0 240px;
+}
+
+.photo {
+  width: 240px;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+}
+
+.tagline {
+  font-size: 15px;
+  color: #8a8480;
+  margin-top: 6px;
+}
+
+.fav-link {
+  display: inline-block;
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+.social-row {
+  list-style: none;
+  padding-left: 0;
+  margin: 18px 0 0 0;
+}
+
+.social-row > li {
+  display: inline;
+  padding-right: 14px;
+}
+
+.social-row a {
+  font-size: 20px;
+  color: #d4763a;
+}
+
+.col-right {
+  flex: 1;
+  padding-top: 8px;
+}
+
+.entry {
+  margin-bottom: 36px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 680px) {
+  .page {
+    flex-direction: column;
+    gap: 28px;
+    margin: 28px auto;
+    align-items: center;
+    text-align: center;
+  }
+
+  .col-left {
+    flex: none;
+    position: static;
+  }
+
+  .photo {
+    width: 180px;
+    height: 210px;
+  }
+
+  .entry {
+    text-align: left;
+  }
+}
+
+@media (max-width: 400px) {
+  .page {
+    padding: 0 18px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .photo {
+    width: 150px;
+    height: 175px;
+  }
+}
